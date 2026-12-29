@@ -69,9 +69,10 @@ the app falls back to the default ttk theme rather than failing.
 ## Repository layout
 
 ```
-folder_sync.py     the whole application
-FolderSync.spec    PyInstaller build spec
-docs/superpowers/specs/2026-03-10-folder-sync-design.md
+folder_sync.py        the whole application
+FolderSync.spec       PyInstaller build spec
+docs/README.md        documentation index
+docs/archive/         completed specs (design spec lives here)
 ```
 
 ## Status
