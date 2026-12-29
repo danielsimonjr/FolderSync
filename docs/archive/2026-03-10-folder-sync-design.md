@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: d4ec5c7 "Add folder sync utility").
+
 # FolderSync — Design Spec
 
 ## Overview
